@@ -26,6 +26,8 @@ const studyMaterial = [
   { date: "2026-11-25", file: "pdfs/2026-11-25.pdf" },
   { date: "2026-11-28", file: "pdfs/2026-11-28.pdf" },
   { date: "2026-12-02", file: "pdfs/2026-12-02.pdf" },
+  { date: "2026-12-04", file: "pdfs/2026-12-04.pdf" },
+  { date: "2026-12-05", file: "pdfs/2026-12-05.pdf" },
 
 
 
